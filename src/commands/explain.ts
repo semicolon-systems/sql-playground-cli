@@ -2,8 +2,8 @@
  * CLI explain command
  */
 
-import { explainSQL } from '@sql-playground/sdk';
-import { fingerprint } from '@sql-playground/engine';
+import { explainSQL } from '@gabrudj/sql-sdk';
+import { fingerprint } from '@gabrudj/sql-engine';
 import chalk from 'chalk';
 import type { CommandModule } from 'yargs';
 

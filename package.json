@@ -1,9 +1,13 @@
 {
-  "name": "@sql-playground/cli",
+  "name": "@gabrudj/sql-cli",
   "version": "0.1.0",
   "description": "SQL Playground CLI tool",
   "license": "MIT",
   "type": "module",
+  "private": false,
+  "publishConfig": {
+    "access": "public"
+  },
   "bin": {
     "sqlx": "./bin/sqlx.js"
   },
@@ -15,8 +19,8 @@
     "clean": "rm -rf dist"
   },
   "dependencies": {
-    "@sql-playground/engine": "^0.1.0",
-    "@sql-playground/sdk": "^0.1.0",
+    "@gabrudj/sql-engine": "^0.1.2",
+    "@gabrudj/sql-sdk": "^0.1.1",
     "chalk": "^5.3.0",
     "yargs": "^17.7.2"
   },
